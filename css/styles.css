@@ -1,0 +1,246 @@
+/* Stylesheet for my final project */
+
+/* CSS stylign reset */
+*
+{
+    padding: 0;
+    margin: 0;
+}
+
+body
+    {
+    background-color: #315248; /* fallback background color in case gradient doesnt work */
+    background: linear-gradient(180deg,rgba(133, 181, 107, 1) 0%, rgb(91, 81, 135) 100%);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #EEEEEE;
+    font-family: sans-serif;
+}
+
+main
+{
+    border-style: outset;
+    border-radius: 8px;
+    filter: drop-shadow(8px 8px 0px #000000);
+    width: 100%;
+    background-color: #60635E;
+}
+
+h1, h2, h3
+{
+    text-shadow: 3px 3px 0px rgba(0, 0, 0, 1);
+}
+
+header h1
+{
+  margin-left: 4em;
+}
+
+main
+{
+    width: 60%;
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+}
+
+footer
+{
+  text-align: center;
+}
+
+label
+{
+    margin-bottom: 10px;
+    display: block;
+}
+
+table
+{
+    margin: 0 auto;
+    border: 3px inset #333;
+}
+tr
+{
+  background-color: #000000;
+}
+
+tr:nth-child(even)
+{
+  background-color: #555555;
+}
+
+#employment tr
+{
+  color: #ffffff;
+  background-color: #220000;
+}
+
+#employment tr:nth-child(even)
+{
+  background-color: #555555;
+}
+
+p
+{
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+img
+{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+.resume-image
+{
+    max-width: 90%;
+    margin: 20px auto;
+    border: 2px solid #9a9a9a;
+    border-radius: 5px;
+    box-shadow: 4px 4px 8px #000;
+}
+
+section
+{
+    margin: 20px;
+    padding: 15px;
+}
+
+ul,
+ol
+{
+    padding-left: 30px;
+    margin: 10px 0;
+}
+
+li
+{
+    margin-bottom: 8px;
+}
+
+#video h2
+{
+    margin-top: 10px;
+    margin-bottom: 1px;
+}
+
+#video h3
+{
+    margin-top: 4px;
+    margin-bottom: 5px;
+}
+
+hr
+{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* Desktop */
+@media only screen and (min-width: 768px)
+{
+  
+  
+  /* Navigation bar formatting */
+
+  nav
+  {
+      padding-top: 6px;
+      padding-bottom: 15px;
+  }
+    
+  nav ul
+  {
+    
+    border-style: outset;
+    border-radius: 8px;
+    filter: drop-shadow(8px 8px 0px #000000);
+    width: 80%;
+    background-color: #C5C5C5;
+    list-style-type: none;
+    margin: auto;
+    padding-left: 0;
+    overflow: hidden;
+    content-align: center;
+    text-align: center;
+    
+  }
+  
+  nav ul li
+{
+    float: none;
+    }
+  
+  nav ul li a
+  {
+    font-size: 120%;
+    color: black;
+    display: block;
+    padding: 2px;
+    margin: 10px;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  
+  nav ul li a:hover
+  {
+    color: white;
+    background-color: #0a0044; /* dark blue when hovering*/
+  }
+}
+
+/* Cellphone styling */
+@media only screen and (max-width: 768px)
+{
+  /* Navigation bar formatting */
+  nav
+  {
+      padding-top: 2px;
+      padding-bottom: 10px;
+  }
+    
+  nav ul
+  {
+    border-style: outset;
+    border-radius: 8px;
+    filter: drop-shadow(8px 8px 0px #000000);
+    width: 80%;
+    background-color: #C5C5C5;
+    list-style-type: none;
+    margin: auto;
+    padding-left: 0;
+    overflow: hidden;
+    content-align: center;
+    text-align: center;
+    
+  }
+  
+  nav ul li
+  {
+    float: left;
+  }
+  
+  nav ul li a
+  {
+    font-size: 120%;
+    color: black;
+    display: block;
+    padding: 2px;
+    margin: 10px;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  
+  nav ul li a:hover
+  {
+    color: white;
+    background-color: #080044; /* dark blue when hovering*/
+  }
+}
