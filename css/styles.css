@@ -173,7 +173,7 @@ hr
   
   nav ul li
 {
-    float: none;
+    float: left;
     }
   
   nav ul li a
